@@ -1,0 +1,23 @@
+# # ─────────────────────────────────────────────────────────────────
+# # Real-Time Facial Expression Recognition – Dependencies
+# # Install with:  pip install -r requirements.txt
+# # ─────────────────────────────────────────────────────────────────
+
+# # Core vision
+# opencv-python>=4.8.0
+# numpy>=1.24.0
+
+# # Face detection (lightweight, CPU-friendly)
+# mediapipe>=0.10.0
+
+# # Expression recognition – FER (fast CNN, ~50 MB, PyTorch-based)
+# fer>=22.4.0
+# torch>=2.0.0
+
+# Real-Time Facial Expression Recognition – Dependencies
+# pip install -r requirements.txt
+
+opencv-python>=4.8.0
+numpy>=1.24.0
+mediapipe>=0.10.0
+onnxruntime>=1.17.0
